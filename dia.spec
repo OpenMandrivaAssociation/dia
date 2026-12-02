@@ -5,10 +5,10 @@
 Summary:	A gtk+ based diagram creation program
 Name:		dia
 Version:	0.98.0
-Release:	4
+Release:	5
 License:	GPLv2+
 Group:		Office
-Url:		https://www.gnome.org/projects/dia
+Url:		https://wiki.gnome.org/Dia
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/dia/%{url_ver}/%{name}-%{version}.tar.xz
 Patch0:		revert-xpm-loader-replacement.patch
 Patch1:		dia-0.98.0-vdx-fix-includes.patch
